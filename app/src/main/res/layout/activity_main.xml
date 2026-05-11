@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+
+    android:padding="12dp"
+    android:paddingTop="200dp">
+
+    <EditText
+        android:id="@+id/etMaKhuVuc"
+        android:layout_width="387dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:hint="Mã khu vực"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etNhietDo"
+        android:layout_width="393dp"
+        android:layout_height="57dp"
+        android:hint="Nhiệt độ"
+        android:inputType="numberSigned" />
+
+    <EditText
+        android:id="@+id/etDoAm"
+        android:layout_width="388dp"
+        android:layout_height="57dp"
+        android:hint="Độ ẩm"
+        android:inputType="numberSigned" />
+
+    <Spinner
+        android:id="@+id/spKieuThoiTiet"
+        android:layout_width="387dp"
+        android:layout_height="50dp"
+        android:prompt="@string/spinner_prompt" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/tvThongKe"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:background="#F5F5F5"
+        android:textSize="12sp"
+        android:textColor="#333333"
+        android:hint="Kết quả thống kê / nội dung lưu trữ sẽ hiện ở đây..." />
+
+</LinearLayout>

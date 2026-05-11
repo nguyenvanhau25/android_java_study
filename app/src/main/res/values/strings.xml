@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Thời Tiết Trong Ngày</string>
+    <string name="spinner_prompt">-- Chọn kiểu thời tiết --</string>
+</resources>

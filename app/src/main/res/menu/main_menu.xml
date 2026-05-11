@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    >
+
+    <item
+        android:id="@+id/menu_them"
+        android:title="Thêm"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_sua"
+        android:title="Sửa"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/menu_xoa"
+        android:title="Xóa"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/menu_thoat"
+        android:title="Thoát"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_thongke"
+        android:title="Thống kê"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_tinhtoan"
+        android:title="Tính toán"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_luu"
+        android:title="Lưu"
+        app:showAsAction="always">
+        <menu>
+            <item
+                android:id="@+id/menu_luu_cache"
+                android:title="Cache Storage" />
+            <item
+                android:id="@+id/menu_luu_internal"
+                android:title="Internal Storage" />
+            <item
+                android:id="@+id/menu_luu_external"
+                android:title="External Storage" />
+        </menu>
+    </item>
+</menu>
